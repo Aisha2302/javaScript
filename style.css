@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #eef3fb;
+  margin: 0;
+}
+
+/* Center wrapper */
+.wrapper {
+  max-width: 800px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+/* Headings */
+h1 {
+  color: #0b3c5d;
+}
+
+h2 {
+  color: #0b3c5d;
+}
+
+/* Card */
+.card {
+  background: #ffffff;
+  width: 350px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Form */
+label {
+  display: block;
+  text-align: left;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Button */
+button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  background: #0b3c5d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #062b44;
+}
+
+/* Message */
+#message {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Table */
+.table-card {
+  width: 100%;
+}
+
+table {
+  width: 85%;          /* minimized width */
+  margin: auto;        /* centered */
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+
+th {
+  background: #0b3c5d;
+  color: white;
+}

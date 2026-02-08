@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Grade Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="wrapper">
+    <h1>Student Grade Calculator</h1>
+
+    <form id="gradeForm" class="card">
+      <label>Student Name</label>
+      <input type="text" id="name">
+
+      <label>Student ID</label>
+      <input type="text" id="studentId">
+
+      <label>Score (0 - 100)</label>
+      <input type="number" id="score">
+
+      <button type="submit">Add Student</button>
+    </form>
+
+    <p id="message"></p>
+
+    <div class="card table-card">
+      <h2>Results</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>ID</th>
+            <th>Score</th>
+            <th>Grade</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody">
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
